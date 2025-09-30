@@ -2,14 +2,13 @@
   "name": "nano-banana-photo-editor",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://kenschultz64.github.io/Nano-Banana-App",
+  "homepage": "https://michaeldzec.github.io/Nano-Banana-App",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "vite build"
   },
   "dependencies": {
     "@google/genai": "^1.20.0",
